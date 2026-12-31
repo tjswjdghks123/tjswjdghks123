@@ -1,8 +1,11 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="격투게임 화면처럼 꾸민 배너. 1P 정환, 2P 버그. Full-Stack &amp; Mobile Developer" />
+  <img src="./assets/header.svg" width="100%" alt="Hi, I'm 정환. 격투게임 화면처럼 꾸민 배너. Full-Stack &amp; Mobile Developer" />
 </p>
 
-## 🕹️ My Projects
+청주대학교에서 인공지능소프트웨어를 전공하며 백엔드, 모바일, 게임을 만듭니다.<br />
+정보처리기사를 보유하고 있고, 틈틈이 스프라이트와 일러스트, 웹툰도 그립니다.
+
+## Projects
 
 ### M.U.G.E.N 캐릭터 개발
 
@@ -23,13 +26,7 @@
 | [**WELL-LESS**](https://github.com/WELL-LESS) | AI 기반 스킨/두피 진단 콘셉트 프로젝트 | Python, Web/AI |
 | [**낙뢰방호 AI 모듈**](https://github.com/tjswjdghks123/CJU_OPEN_LAP_GROUND) | 센서 10개의 합성 데이터로 경보를 시연하는 LSTM 모델 (청주대 오픈랩) | Python, LSTM |
 
-## 🧑‍💻 About Me
-
-- 🎓 청주대학교 인공지능소프트웨어학과 (정보처리기사 보유)
-- 🛠️ 백엔드 · 모바일 · 3D/게임 대시보드까지 이것저것 뚝딱 만드는 편
-- 🎨 짬 날 때 스프라이트 작업이랑 일러스트/웹툰도 합니다
-
-## 🎮 Skill Set
+## Skills
 
 | 분야 | 기술 |
 | :--- | :--- |
@@ -37,6 +34,6 @@
 | **Mobile** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) |
 | **Game** | ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white) ![M.U.G.E.N](https://img.shields.io/badge/M.U.G.E.N-C8352B?style=flat-square) |
 
-## 🤝 Team
+## Teams
 
 [`@CJU-LIKELION`](https://github.com/CJU-LIKELION) · [`@WELL-LESS`](https://github.com/WELL-LESS) · [`@Mae-chu-ri-al`](https://github.com/Mae-chu-ri-al)
