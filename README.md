@@ -50,11 +50,11 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="./assets/card-korea.svg" width="100%" alt="🔫 한국전쟁 스킨" />
+<a href="https://github.com/tjswjdghks123/dods-korean-war-skin"><img src="./assets/card-korea.svg" width="100%" alt="🔫 한국전쟁 스킨" /></a>
 <br /><b>🔫 한국전쟁 스킨</b><br />Day of Defeat: Source의 미군과 독일군을 국군과 북한군으로 바꾸는 게임 스킨 (비공개)<br /><code>Python</code> <code>Source Engine</code>
 </td>
 <td width="50%" valign="top">
-<img src="./assets/card-airborne.svg" width="100%" alt="🪂 101 공수부대 스킨" />
+<a href="https://github.com/tjswjdghks123/dods-101st-airborne-skin"><img src="./assets/card-airborne.svg" width="100%" alt="🪂 101 공수부대 스킨" /></a>
 <br /><b>🪂 101 공수부대 스킨</b><br />Day of Defeat: Source의 미군을 제101공수사단 병사로 바꾸는 게임 스킨 (비공개)<br /><code>Python</code> <code>Source Engine</code>
 </td>
 </tr>
