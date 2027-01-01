@@ -25,29 +25,55 @@
   <img width="49%" alt="M.U.G.E.N 캐릭터 플레이 영상 4" src="https://github.com/user-attachments/assets/a45053ce-5f19-4541-b6f9-f569fd75ac9c" />
 </p>
 
-### 🚀 다른 프로젝트
+### 🏆 대회 · 팀 프로젝트
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/sangyeop1656/Mashi"><img src="./assets/card-mashi.svg" width="100%" alt="🏃 MASHI" /></a>
+<br /><b>🏃 MASHI</b><br />해커톤에서 <a href="https://github.com/sangyeop1656">@sangyeop1656</a>와 둘이 만든 Unity 게임<br /><code>Unity</code> <code>C#</code>
+</td>
+<td width="50%" valign="top">
 <a href="https://hatch-gamma-orpin.vercel.app/"><img src="./assets/card-hatch.svg" width="100%" alt="🐣 Hatch" /></a>
 <br /><b>🐣 Hatch</b><br />스터디 매칭 모바일 앱 (Google Play 배포 준비/운영)<br />🌐 <a href="https://hatch-gamma-orpin.vercel.app/">웹에서 보기 (Vercel)</a><br /><code>Flutter</code> <code>Dart</code> <code>Supabase</code>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/WELL-LESS"><img src="./assets/card-well-less.svg" width="100%" alt="💧 WELL-LESS" /></a>
 <br /><b>💧 WELL-LESS</b><br />AI 기반 스킨/두피 진단 콘셉트 프로젝트<br /><code>Python</code> <code>Web/AI</code>
 </td>
+<td width="50%"></td>
 </tr>
+</table>
+
+### 🏫 학교 과제
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/tjswjdghks123/GhiMal_GwaJe"><img src="./assets/card-grade.svg" width="100%" alt="📝 학점 계산기" /></a>
+<br /><b>📝 학점 계산기</b><br />과목과 학점을 입력하면 평균을 내는 프로그램<br /><code>Java</code> <code>Swing</code>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
+
+### 🏢 기업 협업 (오픈랩)
+
+<table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/tjswjdghks123/CJU_OPEN_LAP_GROUND"><img src="./assets/card-ground.svg" width="100%" alt="⚡ 낙뢰방호 AI 모듈" /></a>
 <br /><b>⚡ 낙뢰방호 AI 모듈</b><br />합성 센서 데이터로 경보를 시연하는 LSTM 모델 (청주대 오픈랩)<br /><code>Python</code> <code>LSTM</code>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/tjswjdghks123/GhiMal_GwaJe"><img src="./assets/card-grade.svg" width="100%" alt="📝 학점 계산기" /></a>
-<br /><b>📝 학점 계산기</b><br />과목과 학점을 입력하면 평균을 내는 프로그램<br /><code>Java</code> <code>Swing</code>
-</td>
+<td width="50%"></td>
 </tr>
+</table>
+
+### 🎨 개인 프로젝트
+
+<table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/tjswjdghks123/dods-korean-war-skin"><img src="./assets/card-korea.svg" width="100%" alt="🔫 한국전쟁 스킨" /></a>
