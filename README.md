@@ -25,9 +25,12 @@
   <img width="49%" alt="M.U.G.E.N 캐릭터 플레이 영상 4" src="https://github.com/user-attachments/assets/a45053ce-5f19-4541-b6f9-f569fd75ac9c" />
 </p>
 
-### 🏆 대회 · 팀 프로젝트
+### 🚀 프로젝트
 
 <table>
+<tr>
+<th colspan="2" align="left">🏆 대회 · 팀 프로젝트</th>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/sangyeop1656/Mashi"><img src="./assets/card-mashi.svg" width="100%" alt="🏃 MASHI" /></a>
@@ -45,23 +48,22 @@
 </td>
 <td width="50%"></td>
 </tr>
-</table>
-
-### 🏫 학교 과제
-
-<table>
+<tr>
+<th colspan="2" align="left">🏫 학교 과제</th>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/tjswjdghks123/GhiMal_GwaJe"><img src="./assets/card-grade.svg" width="100%" alt="📝 학점 계산기" /></a>
 <br /><b>📝 학점 계산기</b><br />과목과 학점을 입력하면 평균을 내는 프로그램<br /><code>Java</code> <code>Swing</code>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://github.com/tjswjdghks123/-"><img src="./assets/card-calc.svg" width="100%" alt="🧮 사칙연산 계산기" /></a>
+<br /><b>🧮 사칙연산 계산기</b><br />CardLayout으로 화면을 전환하는 정수 계산기<br /><code>Java</code> <code>Swing</code>
+</td>
 </tr>
-</table>
-
-### 🏢 기업 협업 (오픈랩)
-
-<table>
+<tr>
+<th colspan="2" align="left">🏢 기업 협업 (오픈랩)</th>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/tjswjdghks123/CJU_OPEN_LAP_GROUND"><img src="./assets/card-ground.svg" width="100%" alt="⚡ 낙뢰방호 AI 모듈" /></a>
@@ -69,20 +71,25 @@
 </td>
 <td width="50%"></td>
 </tr>
-</table>
-
-### 🎨 개인 프로젝트
-
-<table>
 <tr>
+<th colspan="2" align="left">🎨 개인 프로젝트</th>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/tjswjdghks123/M.U.G.E.N_Char_Development"><img src="./assets/card-allmight.svg" width="100%" alt="💪 올마이트" /></a>
+<br /><b>💪 M.U.G.E.N 올마이트</b><br />기존 캐릭터를 바탕으로 고쳐 만든 격투게임 캐릭터의 최신 버전 (그림 2,005장, 동작 309개)<br /><code>M.U.G.E.N</code> <code>CNS</code>
+</td>
 <td width="50%" valign="top">
 <a href="https://github.com/tjswjdghks123/dods-korean-war-skin"><img src="./assets/card-korea.svg" width="100%" alt="🔫 한국전쟁 스킨" /></a>
 <br /><b>🔫 한국전쟁 스킨</b><br />Day of Defeat: Source의 미군과 독일군을 국군과 북한군으로 바꾸는 게임 스킨 (비공개)<br /><code>Python</code> <code>Source Engine</code>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/tjswjdghks123/dods-101st-airborne-skin"><img src="./assets/card-airborne.svg" width="100%" alt="🪂 101 공수부대 스킨" /></a>
 <br /><b>🪂 101 공수부대 스킨</b><br />Day of Defeat: Source의 미군을 제101공수사단 병사로 바꾸는 게임 스킨 (비공개)<br /><code>Python</code> <code>Source Engine</code>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
