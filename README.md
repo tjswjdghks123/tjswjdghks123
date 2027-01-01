@@ -89,7 +89,10 @@
 <a href="https://github.com/tjswjdghks123/dods-101st-airborne-skin"><img src="./assets/card-airborne.svg" width="100%" alt="🪂 101 공수부대 스킨" /></a>
 <br /><b>🪂 101 공수부대 스킨</b><br />Day of Defeat: Source의 미군을 제101공수사단 병사로 바꾸는 게임 스킨 (비공개)<br /><code>Python</code> <code>Source Engine</code>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://github.com/tjswjdghks123/recipe-drawer"><img src="./assets/card-recipe.svg" width="100%" alt="🍲 아빠의 레시피 서랍" /></a>
+<br /><b>🍲 아빠의 레시피 서랍</b><br />유튜브에 쌓인 요리 영상을 종이처럼 뜯어서 바로 요리하는 앱! 요리 좋아하는 아빠를 위해 만들었습니다!! (비공개)<br /><code>Flutter</code> <code>Dart</code> <code>Supabase</code>
+</td>
 </tr>
 </table>
 
