@@ -69,7 +69,10 @@
 <a href="https://github.com/tjswjdghks123/CJU_OPEN_LAP_GROUND"><img src="./assets/card-ground.svg" width="100%" alt="⚡ 낙뢰방호 AI 모듈" /></a>
 <br /><b>⚡ 낙뢰방호 AI 모듈</b><br />합성 센서 데이터로 경보를 시연하는 LSTM 모델 (청주대 오픈랩)<br /><code>Python</code> <code>LSTM</code>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<img src="./assets/card-condition.svg" width="100%" alt="🏭 설비 상태 예측 시뮬레이터" />
+<br /><b>🏭 설비 상태 예측 시뮬레이터</b><br />조건을 바꿔 가며 설비의 상태와 남은 수명을 미리 보는 프로그램 (인턴, 비공개)<br /><code>JavaScript</code> <code>LSTM</code> <code>Electron</code>
+</td>
 </tr>
 <tr>
 <th colspan="2" align="left">🎨 개인 프로젝트</th>
