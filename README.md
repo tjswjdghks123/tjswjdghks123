@@ -14,7 +14,7 @@
 
 ## 🕹️ My Projects
 
-### 🥊 M.U.G.E.N 캐릭터 개발
+### 🥊 고등학생때 부터 개발을 시작하여 개발에 입문하게 된 프로젝트 (M.U.G.E.N 캐릭터 개발)
 
 격투게임 엔진 M.U.G.E.N에서 움직이는 커스텀 캐릭터와 스프라이트 애니메이션을 만듭니다. 👉 [저장소 보기](https://github.com/tjswjdghks123/M.U.G.E.N_Char_Development)
 
