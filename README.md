@@ -77,4 +77,4 @@
 
 ## 🤝 Team
 
-🦁 [`@CJU-LIKELION`](https://github.com/CJU-LIKELION) · 💧 [`@WELL-LESS`](https://github.com/WELL-LESS) · 🐦 [`@Mae-chu-ri-al`](https://github.com/Mae-chu-ri-al)
+🦁 [`@CJU-LIKELION`](https://github.com/CJU-LIKELION) (14기 3팀 [`CTL-3-team3`](https://github.com/CJU-LIKELION/CTL-3-team3)) · 💧 [`@WELL-LESS`](https://github.com/WELL-LESS) · 🐦 [`@Mae-chu-ri-al`](https://github.com/Mae-chu-ri-al)
