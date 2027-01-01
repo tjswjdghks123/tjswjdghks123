@@ -48,6 +48,16 @@
 <br /><b>📝 학점 계산기</b><br />과목과 학점을 입력하면 평균을 내는 프로그램<br /><code>Java</code> <code>Swing</code>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/card-korea.svg" width="100%" alt="🔫 한국전쟁 스킨" />
+<br /><b>🔫 한국전쟁 스킨</b><br />Day of Defeat: Source의 미군과 독일군을 국군과 북한군으로 바꾸는 게임 스킨 (비공개)<br /><code>Python</code> <code>Source Engine</code>
+</td>
+<td width="50%" valign="top">
+<img src="./assets/card-airborne.svg" width="100%" alt="🪂 101 공수부대 스킨" />
+<br /><b>🪂 101 공수부대 스킨</b><br />Day of Defeat: Source의 미군을 제101공수사단 병사로 바꾸는 게임 스킨 (비공개)<br /><code>Python</code> <code>Source Engine</code>
+</td>
+</tr>
 </table>
 
 ## 🎮 Skill Set
