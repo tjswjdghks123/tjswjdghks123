@@ -112,6 +112,7 @@
   <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" />
   <img alt="Unity" src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" />
   <img alt="M.U.G.E.N" src="https://img.shields.io/badge/M.U.G.E.N-C8352B?style=for-the-badge" />
+  <img alt="Fighter Factory" src="https://img.shields.io/badge/Fighter_Factory-352847?style=for-the-badge" />
 </p>
 
 ## 🤝 Team
