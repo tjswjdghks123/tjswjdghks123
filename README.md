@@ -62,7 +62,7 @@
 </td>
 </tr>
 <tr>
-<th colspan="2" align="left">🏢 기업 협업 (오픈랩)</th>
+<th colspan="2" align="left">🏢 기업 협업 (오픈랩) 및 인턴</th>
 </tr>
 <tr>
 <td width="50%" valign="top">
