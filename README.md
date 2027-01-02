@@ -111,8 +111,10 @@
   <img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
   <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" />
   <img alt="Unity" src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" />
-  <img alt="M.U.G.E.N" src="https://img.shields.io/badge/M.U.G.E.N-C8352B?style=for-the-badge" />
-  <img alt="Fighter Factory" src="https://img.shields.io/badge/Fighter_Factory-FFD400?style=for-the-badge" />
+  <br />
+  <img alt="Figma" src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+  <img alt="M.U.G.E.N" src="./assets/badge-mugen.svg" />
+  <img alt="Fighter Factory" src="./assets/badge-fighter-factory.svg" />
 </p>
 
 ## 🤝 Team
