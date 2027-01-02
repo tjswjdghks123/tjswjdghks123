@@ -37,8 +37,8 @@
 <br /><b>🏃 MASHI</b><br />해커톤에서 <a href="https://github.com/sangyeop1656">@sangyeop1656</a>와 둘이 만든 Unity 게임<br /><code>Unity</code> <code>C#</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://hatch-gamma-orpin.vercel.app/"><img src="./assets/card-hatch.svg" width="100%" alt="🥚 Hatch" /></a>
-<br /><b>🥚 Hatch</b><br />스터디 매칭 모바일 앱 (Google Play 배포 준비/운영)<br />🌐 <a href="https://hatch-gamma-orpin.vercel.app/">웹에서 보기 (Vercel)</a><br /><code>Flutter</code> <code>Dart</code> <code>Supabase</code>
+<a href="https://github.com/tjswjdghks123/tjswjdghks123/tree/main/projects/hatch"><img src="./assets/card-hatch.svg" width="100%" alt="🥚 Hatch" /></a>
+<br /><b>🥚 Hatch</b><br />팀원을 찾고 함께 일하는 모바일 앱 (Google Play 배포, 캡스톤 경진대회 동상)<br />🙋 앱 디자인, 마스코트, Flutter 화면 구현<br />📂 <a href="https://github.com/tjswjdghks123/tjswjdghks123/tree/main/projects/hatch">내가 한 일 · 포스터 보기</a><br />🌐 <a href="https://hatch-gamma-orpin.vercel.app/">웹에서 보기 (Vercel)</a><br /><code>Flutter</code> <code>Dart</code> <code>Supabase</code>
 </td>
 </tr>
 <tr>
