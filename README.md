@@ -113,8 +113,8 @@
   <img alt="Unity" src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" />
   <br />
   <img alt="Figma" src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-  <img alt="M.U.G.E.N" src="./assets/badge-mugen.svg" />
-  <img alt="Fighter Factory" src="./assets/badge-fighter-factory.svg" />
+  <img alt="M.U.G.E.N" src="./assets/badge-mugen-white.svg" />
+  <img alt="Fighter Factory" src="./assets/badge-fighter-factory-white.svg" />
 </p>
 
 ## 🤝 Team
